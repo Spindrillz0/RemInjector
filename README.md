@@ -32,7 +32,7 @@ Reminjector.exe 77777 "Path/To/Your/DLL.dll"
 | ---------- | ---------- | ---------- |
 | Executable | RemInjector.exe | The injector executable |
 | Process ID | 77777 | The target process ID |
-| DLL Path | The path to the DLL you want to inject |
+| DLL Path | "Path/To/Your/DLL.dll" | The path to the DLL you want to inject |
 
 
 ### Direct Usage
